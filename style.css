@@ -1,0 +1,66 @@
+#body {
+  background-color: cyan;
+  display: flex;
+  justify-content: center;
+}
+
+.to-do-h1 {
+  color: blue;
+  text-align: center;
+  font-size: 40px;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+.input-container{
+  text-align: center;
+}
+.to-do {
+  border-width: 3px;
+  border-color: darkblue;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 16px;
+  background-color: bisque;
+}
+
+.Add-btn {
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 16px;
+  margin-left: 20px;
+  background-color: blueviolet;
+  color: white;
+  border: none;
+}
+.Add-btn:hover {
+  cursor: pointer;
+}
+
+.Add-btn:active {
+  box-shadow: 2px 2px 2px blueviolet;
+}
+
+.to-do-list {
+  margin-top: 36px;
+}
+
+.to-do-list li {
+  font-size: 24px;
+  color: darkblue;
+  margin-top: 16px;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+
+
+.edit, .delete{
+  font-size: 12px;
+  margin-left: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.edit:hover, .delete:hover{
+     cursor: pointer;
+}
